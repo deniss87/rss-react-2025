@@ -168,7 +168,13 @@ Displays when items are selected and contains:
 
 **🔗 PR:** [_link_](https://github.com/deniss87/REACT2025Q3/pull/5)
 
-</details>
+## </details>
+
+## 📸 Preview
+
+![Preview](https://github.com/deniss87/deniss87/blob/main/assets/images/pokemon-app/pokemon-app-preview.png)
+
+---
 
 ## 🚀 Project Setup & Running
 
